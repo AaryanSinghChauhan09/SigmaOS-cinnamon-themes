@@ -1,6 +1,6 @@
 ---
 name: sigmaos-cinnamon-themes-maintenance
-description: Maintain SigmaOS-cinnamon-themes (system): Part of SigmaOS multi-repository architecture.
+description: "Maintain SigmaOS-cinnamon-themes (system): Part of SigmaOS multi-repository architecture."
 ---
 
 # SigmaOS-cinnamon-themes Maintenance & Parity Skill
