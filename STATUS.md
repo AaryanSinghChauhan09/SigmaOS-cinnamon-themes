@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Part of SigmaOS multi-repository architecture.
+- **Description:** Cinnamon theme asset registry - name-to-path resolution for theme assets
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-cinnamon-themes` · Version `0.1.0` · Kind `theme_engine` · Category `Desktop/UI`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

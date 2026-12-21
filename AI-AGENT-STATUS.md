@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-cinnamon-themes
-- **Description:** Part of SigmaOS multi-repository architecture.
+- **Description:** Cinnamon theme asset registry - name-to-path resolution for theme assets
 - **Implementation:** Rust — 3 source file(s), ~353 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** docs: add declared dependency links to README (2026-12-21)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** docs(skill): sync skills/ mirror with filled .agents status (2026-12-21)
+- **Working tree:** 2 uncommitted change(s)
 
 ## Connection status
 
