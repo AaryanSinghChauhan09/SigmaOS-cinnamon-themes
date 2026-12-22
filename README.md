@@ -1,6 +1,6 @@
 # SigmaOS-cinnamon-themes
 
-- **Description:** Part of SigmaOS multi-repository architecture.
+- **Description:** Cinnamon theme asset registry - name-to-path resolution for theme assets
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~337 non-empty LOC
 - **Tests:** `tests/` present
