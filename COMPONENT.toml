@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "Cinnamon theme asset registry - name-to-path resolution for theme assets"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
