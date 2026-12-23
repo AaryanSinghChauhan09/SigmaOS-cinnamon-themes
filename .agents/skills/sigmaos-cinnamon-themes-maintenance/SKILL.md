@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-cinnamon-themes` code, tests, manifes
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "sigmaos-cinnamon-themes" |
 | **Depends on** | "SigmaOS-system" |
 
 ## 2. Current Status
