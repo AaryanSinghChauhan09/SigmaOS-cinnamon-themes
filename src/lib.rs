@@ -117,6 +117,26 @@ impl AssetRegistry {
     }
 }
 
+/// Backwards-compatible component handle (kept for existing callers/tests).
+#[derive(Debug, Default)]
+pub struct Component {
+    name: &'static str,
+}
+
+impl Component {
+    /// Create the component handle.
+    pub fn new() -> Self {
+        Self {
+            name: "SigmaOS Component",
+        }
+    }
+
+    /// Component label.
+    pub fn name(&self) -> &'static str {
+        self.name
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -153,25 +173,5 @@ mod tests {
             AssetRegistry::new().resolve("x"),
             Err(AssetError::NotFound(_))
         ));
-    }
-}
-
-/// Backwards-compatible component handle (kept for existing callers/tests).
-#[derive(Debug, Default)]
-pub struct Component {
-    name: &'static str,
-}
-
-impl Component {
-    /// Create the component handle.
-    pub fn new() -> Self {
-        Self {
-            name: "SigmaOS Component",
-        }
-    }
-
-    /// Component label.
-    pub fn name(&self) -> &'static str {
-        self.name
     }
 }
