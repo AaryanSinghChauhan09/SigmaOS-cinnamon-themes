@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Cinnamon theme asset registry - name-to-path resolution for theme assets
- Cinnamon theme asset registry - name-to-path resolution for theme assets
+ SigmaOS component: Cinnamon theme asset registry - name-to-path resolution for theme assets
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
