@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [cinnamon-themes_Wiki](cinnamon-themes_Wiki.md) — SigmaOS-cinnamon-themes Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-cinnamon-themes — Development Plan
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-cinnamon-themes — Regression Matrix
 - [SIGMAOS-CINNAMON-THEMES_Wiki](SIGMAOS-CINNAMON-THEMES_Wiki.md) — SigmaOS-SigmaOS-cinnamon-themes Component Wiki
 
